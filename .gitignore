@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.env
+models/*.gguf
+output/*
+logs/*
+.ipynb_checkpoints/
+invoice.pdf
+input/
+*.gguf
+.streamlit/secrets.toml
